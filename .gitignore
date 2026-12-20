@@ -1,0 +1,46 @@
+# Secrets & environment
+.env
+.env.*
+*.key
+*.pem
+credentials.json
+token.json
+
+# Private local state & user memory (must never be committed)
+.social-media-skill/
+profile.md
+voice.md
+learnings.md
+feedback.jsonl
+# Keep blank templates tracked
+!skills/social-media-agent/assets/templates/profile.md
+!skills/social-media-agent/assets/templates/voice.md
+!skills/social-media-agent/assets/templates/learnings.md
+
+# Generated media kits & scratch outputs
+social-kits/
+raw/
+exports/
+contact_sheets/
+captions/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.csv
+
+# Python / OS / IDE
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
